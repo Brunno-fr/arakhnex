@@ -1,0 +1,103 @@
+:root {
+  color-scheme: dark;
+  font-family: system-ui, sans-serif;
+  color: #f5f6f8;
+  background: #0a0b0e;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100svh;
+  margin: 0;
+  background: radial-gradient(ellipse at 25% 45%, #271319, transparent 56%);
+}
+
+.site-header,
+.preview {
+  width: min(100% - 2.5rem, 68rem);
+  margin-inline: auto;
+}
+
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: 5rem;
+  border-bottom: 1px solid #34343c;
+}
+
+.site-header a {
+  color: inherit;
+}
+
+.wordmark {
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-decoration: none;
+}
+
+.language {
+  padding: 0.625rem 0.875rem;
+  border: 1px solid #52515b;
+  border-radius: 0.5rem;
+  text-decoration: none;
+}
+
+.language:hover {
+  border-color: #ff9da5;
+}
+
+a:focus-visible {
+  outline: 2px solid #ff9da5;
+  outline-offset: 4px;
+}
+
+.preview {
+  padding-block: clamp(6rem, 18vh, 13rem);
+}
+
+.preview-label {
+  margin: 0 0 0.75rem;
+  color: #ff9da5;
+  font-size: 0.85rem;
+  font-weight: 650;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+h1 {
+  width: fit-content;
+  margin: 0;
+  color: #e8e9ee;
+  font-size: clamp(2.65rem, 11vw, 8.5rem);
+  font-weight: 850;
+  letter-spacing: -0.06em;
+  line-height: 1;
+}
+
+@supports (background-clip: text) {
+  h1 {
+    background: linear-gradient(170deg, #fff 15%, #b2b5c2 58%, #f6f7fb 80%);
+    background-clip: text;
+    color: transparent;
+  }
+}
+
+.description {
+  max-width: 33ch;
+  margin-block: 1.5rem 0;
+  color: #c5c5cf;
+  font-size: clamp(1.05rem, 2vw, 1.35rem);
+  line-height: 1.6;
+}
+
+@media (forced-colors: active) {
+  h1 {
+    background: none;
+    color: CanvasText;
+  }
+}
